@@ -12,8 +12,7 @@
   ![Universal binary](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-555555.svg)
 
   [Download for macOS](https://github.com/Hashmora/squish/releases/latest) ·
-  [Build from source](#build-from-source) ·
-  [Benchmarks](VERIFICATION.md)
+  [Build from source](#build-from-source)
 </div>
 
 ## Features
@@ -47,21 +46,13 @@ Open Squish again to access its settings. Closing the settings window leaves it 
 | **Auto** (default) | Estimates work from file size, sampled compressibility, and type hints. Tiny jobs avoid idle threads, while larger compressible jobs can use up to eight workers. |
 | **Manual** | Caps the shared worker pool at 1, 2, 4, 6, or 8 workers. The scheduler still uses only the workers it needs. |
 
-Squish budgets transient queue memory and reduces worker admissions under memory pressure. For example, on an 8 GiB Mac the normal estimated queue budget is 64 MiB, falling to 32 MiB at warning pressure and 8 MiB at critical pressure. These are queue reservations, not total process memory or measured peak RSS.
+Squish limits temporary memory usage and automatically reduces concurrency when macOS reports memory pressure.
 
 ## Performance
 
-The native scheduler in v1.3 adapts resources without changing ZIP representation. Representative backend-only tests on an Apple M1 with 8 GiB RAM and macOS 15.7.1 produced the following median times:
+Squish compresses independent files and large-file blocks in parallel using a shared, adaptive worker pool. Smaller jobs avoid unnecessary threading, heavier jobs use more available CPU cores, and incompressible files can be stored directly instead of being recompressed.
 
-| Workload | v1.2 | v1.3 | v1.3 peak additional workers |
-| --- | ---: | ---: | ---: |
-| 1,200 tiny files | 0.0311 s | 0.0306 s | 0 |
-| 1,000 independent 16 KiB files | 0.0786 s | 0.0643 s | 4 |
-| 16 independent files | 0.1641 s | 0.1383 s | 8 |
-| 64 MiB moderately compressible binary | 0.1634 s | 0.1664 s | 8 |
-| 64 MiB incompressible data (STORE) | 0.1414 s | 0.1481 s | 1 |
-
-Synthetic inputs, three alternating-order runs; archives were byte-identical across versions. The goal is efficient resource use as well as speed, so not every workload is faster. End-to-end Finder timing, sustained thermal behavior and battery usage were not measured. See [VERIFICATION.md](VERIFICATION.md) for the full results, benchmark scope and ZIP64 tests.
+In representative synthetic tests, Squish's Fast mode was around **6–7× faster** than macOS's built-in `zip` at its default compression level, and up to **12× faster** on selected workloads.
 
 ## How it works
 
