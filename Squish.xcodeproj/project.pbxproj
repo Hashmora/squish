@@ -1,0 +1,618 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+        A0A000000000000000000001 /* ZipEngine.c in Sources */ = {isa = PBXBuildFile; fileRef = A0A000000000000000000002 /* ZipEngine.c */; };
+		09EF66BD1FE746DDAF851669 /* ProgressPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09EF66BC1FE746DDAF851669 /* ProgressPanelView.swift */; };
+		4946BBDB2FDDEA760087F757 /* SquishApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4946BBDA2FDDEA760087F757 /* SquishApp.swift */; };
+		4946BBDD2FDDEA760087F757 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4946BBDC2FDDEA760087F757 /* ContentView.swift */; };
+		4946BBDF2FDDEA780087F757 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4946BBDE2FDDEA780087F757 /* Assets.xcassets */; };
+		4946BBE22FDDEA780087F757 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4946BBE12FDDEA780087F757 /* Preview Assets.xcassets */; };
+		4946BBED2FDDEA780087F757 /* SquishTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4946BBEC2FDDEA780087F757 /* SquishTests.swift */; };
+		4946BBF72FDDEA780087F757 /* SquishUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4946BBF62FDDEA780087F757 /* SquishUITests.swift */; };
+		4946BBF92FDDEA780087F757 /* SquishUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4946BBF82FDDEA780087F757 /* SquishUITestsLaunchTests.swift */; };
+		4946BC052FDDEA760087F757 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4946BC062FDDEA760087F757 /* AppDelegate.swift */; };
+		E58E2AC86CE743D495C73677 /* CompressionTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58E2AC76CE743D495C73677 /* CompressionTask.swift */; };
+		F3E0B088FB144412949F282F /* ProgressPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3E0B087FB144412949F282F /* ProgressPanelController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4946BBE92FDDEA780087F757 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4946BBCF2FDDEA760087F757 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4946BBD62FDDEA760087F757;
+			remoteInfo = Squish;
+		};
+		4946BBF32FDDEA780087F757 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4946BBCF2FDDEA760087F757 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4946BBD62FDDEA760087F757;
+			remoteInfo = Squish;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+        A0A000000000000000000002 /* ZipEngine.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ZipEngine.c; sourceTree = "<group>"; };
+        A0A000000000000000000003 /* ZipEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ZipEngine.h; sourceTree = "<group>"; };
+		09EF66BC1FE746DDAF851669 /* ProgressPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressPanelView.swift; sourceTree = "<group>"; };
+		4946BBD72FDDEA760087F757 /* Squish.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Squish.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4946BBDA2FDDEA760087F757 /* SquishApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquishApp.swift; sourceTree = "<group>"; };
+		4946BBDC2FDDEA760087F757 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4946BBDE2FDDEA780087F757 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4946BBE12FDDEA780087F757 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		4946BBE32FDDEA780087F757 /* Squish.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Squish.entitlements; sourceTree = "<group>"; };
+		4946BBE82FDDEA780087F757 /* SquishTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SquishTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4946BBEC2FDDEA780087F757 /* SquishTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquishTests.swift; sourceTree = "<group>"; };
+		4946BBF22FDDEA780087F757 /* SquishUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SquishUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4946BBF62FDDEA780087F757 /* SquishUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquishUITests.swift; sourceTree = "<group>"; };
+		4946BBF82FDDEA780087F757 /* SquishUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquishUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		4946BC062FDDEA760087F757 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E58E2AC76CE743D495C73677 /* CompressionTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompressionTask.swift; sourceTree = "<group>"; };
+		F3E0B087FB144412949F282F /* ProgressPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressPanelController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4946BBD42FDDEA760087F757 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4946BBE52FDDEA780087F757 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4946BBEF2FDDEA780087F757 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4946BBCE2FDDEA760087F757 = {
+			isa = PBXGroup;
+			children = (
+				4946BBD92FDDEA760087F757 /* Squish */,
+				4946BBEB2FDDEA780087F757 /* SquishTests */,
+				4946BBF52FDDEA780087F757 /* SquishUITests */,
+				4946BBD82FDDEA760087F757 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4946BBD82FDDEA760087F757 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4946BBD72FDDEA760087F757 /* Squish.app */,
+				4946BBE82FDDEA780087F757 /* SquishTests.xctest */,
+				4946BBF22FDDEA780087F757 /* SquishUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4946BBD92FDDEA760087F757 /* Squish */ = {
+			isa = PBXGroup;
+			children = (
+				4946BC062FDDEA760087F757 /* AppDelegate.swift */,
+                A0A000000000000000000002 /* ZipEngine.c */,
+                A0A000000000000000000003 /* ZipEngine.h */,
+				09EF66BC1FE746DDAF851669 /* ProgressPanelView.swift */,
+				F3E0B087FB144412949F282F /* ProgressPanelController.swift */,
+				E58E2AC76CE743D495C73677 /* CompressionTask.swift */,
+				4946BBDA2FDDEA760087F757 /* SquishApp.swift */,
+				4946BBDC2FDDEA760087F757 /* ContentView.swift */,
+				4946BBDE2FDDEA780087F757 /* Assets.xcassets */,
+				4946BBE32FDDEA780087F757 /* Squish.entitlements */,
+				4946BBE02FDDEA780087F757 /* Preview Content */,
+			);
+			path = Squish;
+			sourceTree = "<group>";
+		};
+		4946BBE02FDDEA780087F757 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				4946BBE12FDDEA780087F757 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		4946BBEB2FDDEA780087F757 /* SquishTests */ = {
+			isa = PBXGroup;
+			children = (
+				4946BBEC2FDDEA780087F757 /* SquishTests.swift */,
+			);
+			path = SquishTests;
+			sourceTree = "<group>";
+		};
+		4946BBF52FDDEA780087F757 /* SquishUITests */ = {
+			isa = PBXGroup;
+			children = (
+				4946BBF62FDDEA780087F757 /* SquishUITests.swift */,
+				4946BBF82FDDEA780087F757 /* SquishUITestsLaunchTests.swift */,
+			);
+			path = SquishUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4946BBD62FDDEA760087F757 /* Squish */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4946BBFC2FDDEA780087F757 /* Build configuration list for PBXNativeTarget "Squish" */;
+			buildPhases = (
+				4946BBD32FDDEA760087F757 /* Sources */,
+				4946BBD42FDDEA760087F757 /* Frameworks */,
+				4946BBD52FDDEA760087F757 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Squish;
+			productName = Squish;
+			productReference = 4946BBD72FDDEA760087F757 /* Squish.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4946BBE72FDDEA780087F757 /* SquishTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4946BBFF2FDDEA780087F757 /* Build configuration list for PBXNativeTarget "SquishTests" */;
+			buildPhases = (
+				4946BBE42FDDEA780087F757 /* Sources */,
+				4946BBE52FDDEA780087F757 /* Frameworks */,
+				4946BBE62FDDEA780087F757 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4946BBEA2FDDEA780087F757 /* PBXTargetDependency */,
+			);
+			name = SquishTests;
+			productName = SquishTests;
+			productReference = 4946BBE82FDDEA780087F757 /* SquishTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4946BBF12FDDEA780087F757 /* SquishUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4946BC022FDDEA780087F757 /* Build configuration list for PBXNativeTarget "SquishUITests" */;
+			buildPhases = (
+				4946BBEE2FDDEA780087F757 /* Sources */,
+				4946BBEF2FDDEA780087F757 /* Frameworks */,
+				4946BBF02FDDEA780087F757 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4946BBF42FDDEA780087F757 /* PBXTargetDependency */,
+			);
+			name = SquishUITests;
+			productName = SquishUITests;
+			productReference = 4946BBF22FDDEA780087F757 /* SquishUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4946BBCF2FDDEA760087F757 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					4946BBD62FDDEA760087F757 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					4946BBE72FDDEA780087F757 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 4946BBD62FDDEA760087F757;
+					};
+					4946BBF12FDDEA780087F757 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 4946BBD62FDDEA760087F757;
+					};
+				};
+			};
+			buildConfigurationList = 4946BBD22FDDEA760087F757 /* Build configuration list for PBXProject "Squish" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4946BBCE2FDDEA760087F757;
+			productRefGroup = 4946BBD82FDDEA760087F757 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4946BBD62FDDEA760087F757 /* Squish */,
+				4946BBE72FDDEA780087F757 /* SquishTests */,
+				4946BBF12FDDEA780087F757 /* SquishUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4946BBD52FDDEA760087F757 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4946BBE22FDDEA780087F757 /* Preview Assets.xcassets in Resources */,
+				4946BBDF2FDDEA780087F757 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4946BBE62FDDEA780087F757 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4946BBF02FDDEA780087F757 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4946BBD32FDDEA760087F757 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4946BC052FDDEA760087F757 /* AppDelegate.swift in Sources */,
+                A0A000000000000000000001 /* ZipEngine.c in Sources */,
+				09EF66BD1FE746DDAF851669 /* ProgressPanelView.swift in Sources */,
+				F3E0B088FB144412949F282F /* ProgressPanelController.swift in Sources */,
+				E58E2AC86CE743D495C73677 /* CompressionTask.swift in Sources */,
+				4946BBDD2FDDEA760087F757 /* ContentView.swift in Sources */,
+				4946BBDB2FDDEA760087F757 /* SquishApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4946BBE42FDDEA780087F757 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4946BBED2FDDEA780087F757 /* SquishTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4946BBEE2FDDEA780087F757 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4946BBF72FDDEA780087F757 /* SquishUITests.swift in Sources */,
+				4946BBF92FDDEA780087F757 /* SquishUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4946BBEA2FDDEA780087F757 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4946BBD62FDDEA760087F757 /* Squish */;
+			targetProxy = 4946BBE92FDDEA780087F757 /* PBXContainerItemProxy */;
+		};
+		4946BBF42FDDEA780087F757 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4946BBD62FDDEA760087F757 /* Squish */;
+			targetProxy = 4946BBF32FDDEA780087F757 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4946BBFA2FDDEA780087F757 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4946BBFB2FDDEA780087F757 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		4946BBFD2FDDEA780087F757 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Squish/Squish.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "\"Squish/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Squish needs Finder access to get selected files.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.2;
+                SWIFT_OBJC_BRIDGING_HEADER = Squish/ZipEngine.h;
+                OTHER_LDFLAGS = "-lz";
+				PRODUCT_BUNDLE_IDENTIFIER = com.squish.Squish;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4946BBFE2FDDEA780087F757 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Squish/Squish.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "\"Squish/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Squish needs Finder access to get selected files.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.2;
+                SWIFT_OBJC_BRIDGING_HEADER = Squish/ZipEngine.h;
+                OTHER_LDFLAGS = "-lz";
+				PRODUCT_BUNDLE_IDENTIFIER = com.squish.Squish;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+                GCC_OPTIMIZATION_LEVEL = 3;
+                ENABLE_CODE_COVERAGE = NO;
+                CLANG_COVERAGE_MAPPING = NO;
+                SWIFT_OPTIMIZATION_LEVEL = "-Osize";
+                DEAD_CODE_STRIPPING = YES;
+			};
+			name = Release;
+		};
+		4946BC002FDDEA780087F757 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Squish needs Finder access to get selected files.";
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.squish.SquishTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Squish.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Squish";
+			};
+			name = Debug;
+		};
+		4946BC012FDDEA780087F757 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Squish needs Finder access to get selected files.";
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.squish.SquishTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Squish.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Squish";
+			};
+			name = Release;
+		};
+		4946BC032FDDEA780087F757 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Squish needs Finder access to get selected files.";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.squish.SquishUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Squish;
+			};
+			name = Debug;
+		};
+		4946BC042FDDEA780087F757 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Squish needs Finder access to get selected files.";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.squish.SquishUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Squish;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4946BBD22FDDEA760087F757 /* Build configuration list for PBXProject "Squish" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4946BBFA2FDDEA780087F757 /* Debug */,
+				4946BBFB2FDDEA780087F757 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4946BBFC2FDDEA780087F757 /* Build configuration list for PBXNativeTarget "Squish" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4946BBFD2FDDEA780087F757 /* Debug */,
+				4946BBFE2FDDEA780087F757 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4946BBFF2FDDEA780087F757 /* Build configuration list for PBXNativeTarget "SquishTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4946BC002FDDEA780087F757 /* Debug */,
+				4946BC012FDDEA780087F757 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4946BC022FDDEA780087F757 /* Build configuration list for PBXNativeTarget "SquishUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4946BC032FDDEA780087F757 /* Debug */,
+				4946BC042FDDEA780087F757 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4946BBCF2FDDEA760087F757 /* Project object */;
+}
