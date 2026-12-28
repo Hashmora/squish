@@ -15,7 +15,7 @@ func text(_ str:String,_ size:CGFloat,_ y:CGFloat,_ color:NSColor,_ weight:NSFon
 }
 text("Squish",28,300,NSColor(srgbRed:0.17,green:0.21,blue:0.27,alpha:1),.semibold)
 text("Drag Squish to Applications",16,60,NSColor(srgbRed:0.28,green:0.32,blue:0.39,alpha:1),.medium)
-text("Version 1.2",11,35,NSColor(srgbRed:0.44,green:0.48,blue:0.54,alpha:1),.regular)
+text("Version 1.3",11,35,NSColor(srgbRed:0.44,green:0.48,blue:0.54,alpha:1),.regular)
 NSGraphicsContext.restoreGraphicsState()
 let im=NSBitmapImageRep(cgImage:c.makeImage()!);im.size=NSSize(width:600,height:360)
 try im.representation(using:.png,properties:[:])!.write(to:URL(fileURLWithPath:CommandLine.arguments[1]))

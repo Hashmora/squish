@@ -32,6 +32,28 @@ final class CompressionTask: ObservableObject, Identifiable {
     }
 }
 
+/// One resident observer for the whole queue, including pressure that
+/// arrived while no archive was running. The C scheduler reads this snapshot.
+final class ArchivePressure {
+    static let shared = ArchivePressure()
+    private let lock = NSLock()
+    private var current: Int32 = 0
+    private let source: DispatchSourceMemoryPressure
+    private init() {
+        let q = DispatchQueue(label: "com.squish.memory-pressure", qos: .utility)
+        source = DispatchSource.makeMemoryPressureSource(eventMask: [.normal, .warning, .critical], queue: q)
+        source.setEventHandler { [weak self] in
+            guard let self = self else { return }
+            let flags = self.source.data
+            self.lock.lock()
+            self.current = flags.contains(.critical) ? 2 : (flags.contains(.warning) ? 1 : 0)
+            self.lock.unlock()
+        }
+        source.resume()
+    }
+    var level: Int32 { lock.lock(); defer { lock.unlock() }; return current }
+}
+
 final class EngineObserver {
     let task: CompressionTask
     private var lastUpdate = Date.distantPast

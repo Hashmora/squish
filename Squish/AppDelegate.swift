@@ -24,6 +24,7 @@ class AppDelegate: NSObject, NSApplicationDelegate, UNUserNotificationCenterDele
             forName: NSWorkspace.didActivateApplicationNotification, object: nil, queue: .main
         ) { [weak self] _ in self?.refreshHotKey() }
         if UserDefaults.standard.object(forKey: "launchAtLogin") as? Bool ?? true { registerLoginItem() }
+        _ = ArchivePressure.shared
         _ = ProgressPanelController.shared
         // Open settings on a direct launch, not when launched as a login item.
         let event = NSAppleEventManager.shared().currentAppleEvent
@@ -196,11 +197,11 @@ class AppDelegate: NSObject, NSApplicationDelegate, UNUserNotificationCenterDele
             var error = [CChar](repeating: 0, count: 1024)
             let result = paths.withUnsafeBufferPointer { list in
                 tmp.path.withCString { out in
-                    sq_archive(out, list.baseAddress, Int32(list.count), workers, fast ? 1 : 0,
+                    sq_archive_adaptive(out, list.baseAddress, Int32(list.count), workers, fast ? 1 : 0,
                         { data, processed, total in
                             guard let data = data else { return 0 }
                             return Unmanaged<EngineObserver>.fromOpaque(data).takeUnretainedValue().update(processed,total)
-                        }, ctx, &error, error.count)
+                        }, { _ in ArchivePressure.shared.level }, ctx, nil, &error, error.count)
                 }
             }
             guard result == 0 else {

@@ -12,7 +12,7 @@ struct SettingsPane: View {
                 Image(nsImage: NSApp.applicationIconImage).resizable().frame(width: 56, height: 56)
                 VStack(alignment: .leading, spacing: 3) {
                     Text("Squish").font(.title2.bold())
-                    Text("Version " + (Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.2"))
+                    Text("Version " + (Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.3"))
                         .font(.subheadline).foregroundColor(.secondary)
                 }
                 Spacer()
@@ -41,7 +41,7 @@ struct SettingsPane: View {
                 HStack { Text("Shortcut:"); Text("⌘ L").font(.system(.body, design: .monospaced)).foregroundColor(.secondary) }
             }
             if let loginError = loginError { Text(loginError).font(.caption).foregroundColor(.secondary) }
-            Text("Select items in Finder, then press ⌘L. Squish creates a ZIP alongside them. Auto uses up to all available cores for large archives.")
+            Text("Select items in Finder, then press ⌘L. Squish creates a ZIP alongside them. Auto balances CPU, file complexity and memory. Manual mode sets the maximum number of workers.")
                 .font(.caption).foregroundColor(.secondary).fixedSize(horizontal: false, vertical: true)
             HStack { Spacer(); Button("Quit Squish") { NSApp.terminate(nil) } }
         }
